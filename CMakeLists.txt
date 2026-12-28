@@ -48,6 +48,14 @@ target_sources(mouse_m908
         include/m607/readers.cpp
         include/m607/setters.cpp
         include/m607/writers.cpp
+        include/m612/constructor.cpp
+        include/m612/data.cpp
+        include/m612/getters.cpp
+        include/m612/helpers.cpp
+        include/m612/mouse_m612.h
+        include/m612/readers.cpp
+        include/m612/setters.cpp
+        include/m612/writers.cpp
         include/m686/constructor.cpp
         include/m686/data.cpp
         include/m686/getters.cpp

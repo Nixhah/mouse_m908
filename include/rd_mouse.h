@@ -43,6 +43,7 @@
  */
 class mouse_generic;
 class mouse_m607;
+class mouse_m612;
 class mouse_m686;
 class mouse_m709;
 class mouse_m711;
@@ -113,7 +114,9 @@ class rd_mouse{
 			lightmode_off,
 			lightmode_random,
 			lightmode_reactive_button,
-			lightmode_breathing_rainbow
+			lightmode_breathing_rainbow,
+			lightmode_wave_2, // M612 only
+			lightmode_mode_5 // M612 only
 		};
 		
 		/// The available USB report rates (polling rates)
@@ -128,6 +131,7 @@ class rd_mouse{
 		typedef std::variant<
 			rd_mouse::monostate,
 			mouse_m607,
+			mouse_m612,
 			mouse_m686,
 			mouse_m709,
 			mouse_m711,
@@ -287,6 +291,7 @@ class rd_mouse{
 
 // include header files for the individual models
 #include "m607/mouse_m607.h"
+#include "m612/mouse_m612.h"
 #include "m686/mouse_m686.h"
 #include "m709/mouse_m709.h"
 #include "m711/mouse_m711.h"

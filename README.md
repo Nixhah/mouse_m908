@@ -54,6 +54,7 @@ Redragon M607 Griffin | partial | 0x04d9:0xfc38 | At least reading the  settings
 Redragon M711 Cobra | partial | 0x04d9:0xfc30 | See [this issue](https://github.com/dokutan/mouse_m908/issues/2)
 Redragon M711 Cobra FPS | partial | 0x04d9:0xfc30 | DPI values above 10000 are not supported
 Redragon M913<br>UtechSmart Venus Pro RGB | partial | 0x25a7:0xfa07<br>0x25a7:0xfa08 | See [this issue](https://github.com/dokutan/mouse_m908/issues/15)<br>- Uses a different and unique protocol<br>- Not all features are implemented
+Redragon M612-RGB Predator | experimental | 0x04d9:0xfc61 | - Reading the settings works<br>- Changing the settings works (verified by reading them back)<br>- Macros are untested<br>- Only 7 macros are supported<br>- The names of some led modes are preliminary
 Redragon M686 | experimental | 0x25a7:0xfa34<br>0x25a7:0xfa35 | See [this issue](https://github.com/dokutan/mouse_m908/issues/29)
 Redragon M709 Tiger | experimental | 0x04d9:0xfc2a | See [this issue](https://github.com/dokutan/mouse_m908/issues/1)<br>- Changing the profile works<br>- Changing the settings is untested<br>- Macros are untested<br>- Reading the settings is not properly implemented due to a lack of data
 Redragon M715 Dagger | experimental | 0x04d9:0xfc39 | Nothing is tested<br>- The device specific code is copied from the M711 and mostly unmodified
@@ -65,7 +66,6 @@ Redragon M909 Emperor | generic | 0x04d9:0xfc42 | [please read this](#generic-su
 Redragon M802 Titanoboa 2 | generic | 0x04d9:0xfc42 | [please read this](#generic-support)
 Redragon M901-K-2 "Perdition4" | generic | 0x04d9:0xfc5e | [please read this](#generic-support)
 Redragon 2805 (?) | generic | 0x04d9:0xfc58 | [please read this](#generic-support)
-Redragon M612-RGB Predator | generic | 0x04d9:0xfc61 | [please read this](#generic-support)
 Redragon M901 Perdition | generic | 0x04d9:0xfc02 | [please read this](#generic-support)
 Redragon M901 Perdition (3)<br>Redragon M921-RGB | generic | 0x04d9:0xfc40 | [please read this](#generic-support)
 Redragon M801 Mammoth (RGB?) | generic | 0x04d9:0xfc56 | [please read this](#generic-support)

@@ -20,7 +20,7 @@ sources =  files(
         'include/rd_mouse_wireless.h'
 )
 
-devices = ['generic', 'm607', 'm686', 'm709', 'm711', 'm715', 'm719', 'm721', 'm908', 'm913', 'm990', 'm990chroma']
+devices = ['generic', 'm607', 'm612', 'm686', 'm709', 'm711', 'm715', 'm719', 'm721', 'm908', 'm913', 'm990', 'm990chroma']
 
 foreach device : devices
   sources += files(
